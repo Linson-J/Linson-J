@@ -29,7 +29,7 @@
 💼 **Day Job:** Junior Flutter Developer<br>
 🎯 **Current Mission:** Freelance Flutter contracts + leveling up toward Clean Architecture & BLoC<br>
 🤝 **Side Quest:** Mentor/contributor at **ENRISERS** — student empowerment & career events<br>
-🌐 **HQ:** [linson.ct.ws](https://joellinson.in)
+🌐 **HQ:** [joellinson.in](https://joellinson.in)
 
 </td>
 </tr>
